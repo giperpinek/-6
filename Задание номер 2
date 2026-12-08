@@ -1,0 +1,30 @@
+pocket = int(input("Введите номер кармана (от 0 до 36): "))
+
+#Сразу и фильтр и вывод зеленного 
+if not (0 <= pocket <= 36):
+    print("Ошибка ввода")
+elif pocket == 0:
+    print("Зеленный")
+    
+    
+# От 1 до 10
+elif 1 <= pocket <= 10:
+    if pocket % 2 != 0:
+        print("Красный")
+    else:
+        print ("Черный")
+
+#От 11 до 18
+elif 11 <= pocket <= 18:
+    if pocket % 2 != 0:
+        print("Черный")
+    else:
+        print("Красный")
+
+
+# ОТ 29 до 36
+elif 29 <= pocket <= 36:
+    if pocket % 2 != 0:
+        print("Черный")
+    else:
+        print("Красный")
